@@ -1,0 +1,22 @@
+Speaker Recognition Results
+===========================
+
+Dataset:
+2 speakers, recorded locally
+
+Models Compared:
+1. Baseline TDNN model
+2. Disentangled representation model
+
+Results:
+Baseline Accuracy: 1.0
+Disentangled Accuracy: 0.5
+
+Analysis:
+The baseline model performed better on the small dataset.
+The disentangled model requires more data to effectively separate 
+speaker and environment features.
+
+Conclusion:
+Disentangled representation learning shows promise but needs larger 
+datasets to outperform baseline models.

@@ -1,0 +1,1718 @@
+{
+  "segments": [
+    {
+      "label": "silence",
+      "start": 0.0125,
+      "end": 0.1525,
+      "start_frame": 0,
+      "end_frame": 14
+    },
+    {
+      "label": "unvoiced",
+      "start": 0.1625,
+      "end": 0.4325,
+      "start_frame": 15,
+      "end_frame": 42
+    },
+    {
+      "label": "voiced",
+      "start": 0.4425,
+      "end": 0.4825,
+      "start_frame": 43,
+      "end_frame": 47
+    },
+    {
+      "label": "unvoiced",
+      "start": 0.4925,
+      "end": 0.6825,
+      "start_frame": 48,
+      "end_frame": 67
+    },
+    {
+      "label": "voiced",
+      "start": 0.6925,
+      "end": 0.7125,
+      "start_frame": 68,
+      "end_frame": 70
+    },
+    {
+      "label": "unvoiced",
+      "start": 0.7225,
+      "end": 0.8825,
+      "start_frame": 71,
+      "end_frame": 87
+    },
+    {
+      "label": "voiced",
+      "start": 0.8925,
+      "end": 0.9425,
+      "start_frame": 88,
+      "end_frame": 93
+    },
+    {
+      "label": "unvoiced",
+      "start": 0.9525,
+      "end": 0.9525,
+      "start_frame": 94,
+      "end_frame": 94
+    },
+    {
+      "label": "voiced",
+      "start": 0.9625,
+      "end": 1.0225,
+      "start_frame": 95,
+      "end_frame": 101
+    },
+    {
+      "label": "unvoiced",
+      "start": 1.0325,
+      "end": 1.2825,
+      "start_frame": 102,
+      "end_frame": 127
+    },
+    {
+      "label": "voiced",
+      "start": 1.2925,
+      "end": 1.3325,
+      "start_frame": 128,
+      "end_frame": 132
+    },
+    {
+      "label": "unvoiced",
+      "start": 1.3425,
+      "end": 1.5425,
+      "start_frame": 133,
+      "end_frame": 153
+    },
+    {
+      "label": "voiced",
+      "start": 1.5525,
+      "end": 1.5625,
+      "start_frame": 154,
+      "end_frame": 155
+    },
+    {
+      "label": "unvoiced",
+      "start": 1.5725,
+      "end": 1.6325,
+      "start_frame": 156,
+      "end_frame": 162
+    },
+    {
+      "label": "voiced",
+      "start": 1.6425,
+      "end": 1.6825,
+      "start_frame": 163,
+      "end_frame": 167
+    },
+    {
+      "label": "unvoiced",
+      "start": 1.6925,
+      "end": 1.8725,
+      "start_frame": 168,
+      "end_frame": 186
+    },
+    {
+      "label": "voiced",
+      "start": 1.8825,
+      "end": 2.0625,
+      "start_frame": 187,
+      "end_frame": 205
+    },
+    {
+      "label": "unvoiced",
+      "start": 2.0725,
+      "end": 2.0925,
+      "start_frame": 206,
+      "end_frame": 208
+    },
+    {
+      "label": "voiced",
+      "start": 2.1025,
+      "end": 2.2525,
+      "start_frame": 209,
+      "end_frame": 224
+    },
+    {
+      "label": "unvoiced",
+      "start": 2.2625,
+      "end": 2.5025,
+      "start_frame": 225,
+      "end_frame": 249
+    },
+    {
+      "label": "voiced",
+      "start": 2.5125,
+      "end": 2.7425,
+      "start_frame": 250,
+      "end_frame": 273
+    },
+    {
+      "label": "silence",
+      "start": 2.7525,
+      "end": 2.7925,
+      "start_frame": 274,
+      "end_frame": 278
+    },
+    {
+      "label": "unvoiced",
+      "start": 2.8025,
+      "end": 2.8325,
+      "start_frame": 279,
+      "end_frame": 282
+    },
+    {
+      "label": "voiced",
+      "start": 2.8425,
+      "end": 2.9425,
+      "start_frame": 283,
+      "end_frame": 293
+    },
+    {
+      "label": "unvoiced",
+      "start": 2.9525,
+      "end": 3.1625,
+      "start_frame": 294,
+      "end_frame": 315
+    },
+    {
+      "label": "silence",
+      "start": 3.1725,
+      "end": 3.2825,
+      "start_frame": 316,
+      "end_frame": 327
+    },
+    {
+      "label": "unvoiced",
+      "start": 3.2925,
+      "end": 3.6225,
+      "start_frame": 328,
+      "end_frame": 361
+    },
+    {
+      "label": "silence",
+      "start": 3.6325,
+      "end": 3.7625,
+      "start_frame": 362,
+      "end_frame": 375
+    },
+    {
+      "label": "unvoiced",
+      "start": 3.7725,
+      "end": 3.7725,
+      "start_frame": 376,
+      "end_frame": 376
+    },
+    {
+      "label": "voiced",
+      "start": 3.7825,
+      "end": 3.9825,
+      "start_frame": 377,
+      "end_frame": 397
+    },
+    {
+      "label": "unvoiced",
+      "start": 3.9925,
+      "end": 4.0325,
+      "start_frame": 398,
+      "end_frame": 402
+    },
+    {
+      "label": "voiced",
+      "start": 4.0425,
+      "end": 4.1525,
+      "start_frame": 403,
+      "end_frame": 414
+    },
+    {
+      "label": "unvoiced",
+      "start": 4.1625,
+      "end": 4.2225,
+      "start_frame": 415,
+      "end_frame": 421
+    },
+    {
+      "label": "voiced",
+      "start": 4.2325,
+      "end": 4.4025,
+      "start_frame": 422,
+      "end_frame": 439
+    },
+    {
+      "label": "unvoiced",
+      "start": 4.4125,
+      "end": 4.4225,
+      "start_frame": 440,
+      "end_frame": 441
+    },
+    {
+      "label": "voiced",
+      "start": 4.4325,
+      "end": 4.5725,
+      "start_frame": 442,
+      "end_frame": 456
+    },
+    {
+      "label": "unvoiced",
+      "start": 4.5825,
+      "end": 4.5925,
+      "start_frame": 457,
+      "end_frame": 458
+    },
+    {
+      "label": "voiced",
+      "start": 4.6025,
+      "end": 4.7625,
+      "start_frame": 459,
+      "end_frame": 475
+    },
+    {
+      "label": "unvoiced",
+      "start": 4.7725,
+      "end": 4.8025,
+      "start_frame": 476,
+      "end_frame": 479
+    },
+    {
+      "label": "voiced",
+      "start": 4.8125,
+      "end": 4.9425,
+      "start_frame": 480,
+      "end_frame": 493
+    },
+    {
+      "label": "unvoiced",
+      "start": 4.9525,
+      "end": 5.1325,
+      "start_frame": 494,
+      "end_frame": 512
+    },
+    {
+      "label": "voiced",
+      "start": 5.1425,
+      "end": 5.2225,
+      "start_frame": 513,
+      "end_frame": 521
+    },
+    {
+      "label": "unvoiced",
+      "start": 5.2325,
+      "end": 5.2425,
+      "start_frame": 522,
+      "end_frame": 523
+    },
+    {
+      "label": "silence",
+      "start": 5.2525,
+      "end": 5.2825,
+      "start_frame": 524,
+      "end_frame": 527
+    },
+    {
+      "label": "unvoiced",
+      "start": 5.2925,
+      "end": 5.4125,
+      "start_frame": 528,
+      "end_frame": 540
+    },
+    {
+      "label": "voiced",
+      "start": 5.4225,
+      "end": 5.4925,
+      "start_frame": 541,
+      "end_frame": 548
+    },
+    {
+      "label": "unvoiced",
+      "start": 5.5025,
+      "end": 5.5025,
+      "start_frame": 549,
+      "end_frame": 549
+    },
+    {
+      "label": "voiced",
+      "start": 5.5125,
+      "end": 5.5625,
+      "start_frame": 550,
+      "end_frame": 555
+    },
+    {
+      "label": "unvoiced",
+      "start": 5.5725,
+      "end": 6.1625,
+      "start_frame": 556,
+      "end_frame": 615
+    },
+    {
+      "label": "voiced",
+      "start": 6.1725,
+      "end": 6.1925,
+      "start_frame": 616,
+      "end_frame": 618
+    },
+    {
+      "label": "unvoiced",
+      "start": 6.2025,
+      "end": 6.5025,
+      "start_frame": 619,
+      "end_frame": 649
+    },
+    {
+      "label": "voiced",
+      "start": 6.5125,
+      "end": 6.5425,
+      "start_frame": 650,
+      "end_frame": 653
+    },
+    {
+      "label": "unvoiced",
+      "start": 6.5525,
+      "end": 6.8225,
+      "start_frame": 654,
+      "end_frame": 681
+    },
+    {
+      "label": "voiced",
+      "start": 6.8325,
+      "end": 6.8325,
+      "start_frame": 682,
+      "end_frame": 682
+    },
+    {
+      "label": "unvoiced",
+      "start": 6.8425,
+      "end": 6.8625,
+      "start_frame": 683,
+      "end_frame": 685
+    },
+    {
+      "label": "silence",
+      "start": 6.8725,
+      "end": 6.9125,
+      "start_frame": 686,
+      "end_frame": 690
+    },
+    {
+      "label": "unvoiced",
+      "start": 6.9225,
+      "end": 7.1525,
+      "start_frame": 691,
+      "end_frame": 714
+    },
+    {
+      "label": "voiced",
+      "start": 7.1625,
+      "end": 7.2125,
+      "start_frame": 715,
+      "end_frame": 720
+    },
+    {
+      "label": "unvoiced",
+      "start": 7.2225,
+      "end": 7.2425,
+      "start_frame": 721,
+      "end_frame": 723
+    },
+    {
+      "label": "silence",
+      "start": 7.2525,
+      "end": 7.8225,
+      "start_frame": 724,
+      "end_frame": 781
+    },
+    {
+      "label": "unvoiced",
+      "start": 7.8325,
+      "end": 7.9825,
+      "start_frame": 782,
+      "end_frame": 797
+    },
+    {
+      "label": "silence",
+      "start": 7.9925,
+      "end": 8.0725,
+      "start_frame": 798,
+      "end_frame": 806
+    },
+    {
+      "label": "unvoiced",
+      "start": 8.0825,
+      "end": 8.1225,
+      "start_frame": 807,
+      "end_frame": 811
+    },
+    {
+      "label": "voiced",
+      "start": 8.1325,
+      "end": 8.1925,
+      "start_frame": 812,
+      "end_frame": 818
+    },
+    {
+      "label": "unvoiced",
+      "start": 8.2025,
+      "end": 8.2225,
+      "start_frame": 819,
+      "end_frame": 821
+    },
+    {
+      "label": "voiced",
+      "start": 8.2325,
+      "end": 8.2525,
+      "start_frame": 822,
+      "end_frame": 824
+    },
+    {
+      "label": "unvoiced",
+      "start": 8.2625,
+      "end": 8.2625,
+      "start_frame": 825,
+      "end_frame": 825
+    },
+    {
+      "label": "silence",
+      "start": 8.2725,
+      "end": 8.3625,
+      "start_frame": 826,
+      "end_frame": 835
+    },
+    {
+      "label": "unvoiced",
+      "start": 8.3725,
+      "end": 8.3825,
+      "start_frame": 836,
+      "end_frame": 837
+    },
+    {
+      "label": "voiced",
+      "start": 8.3925,
+      "end": 8.5625,
+      "start_frame": 838,
+      "end_frame": 855
+    },
+    {
+      "label": "unvoiced",
+      "start": 8.5725,
+      "end": 8.5725,
+      "start_frame": 856,
+      "end_frame": 856
+    },
+    {
+      "label": "voiced",
+      "start": 8.5825,
+      "end": 8.8425,
+      "start_frame": 857,
+      "end_frame": 883
+    },
+    {
+      "label": "unvoiced",
+      "start": 8.8525,
+      "end": 8.9725,
+      "start_frame": 884,
+      "end_frame": 896
+    },
+    {
+      "label": "voiced",
+      "start": 8.9825,
+      "end": 9.1625,
+      "start_frame": 897,
+      "end_frame": 915
+    },
+    {
+      "label": "unvoiced",
+      "start": 9.1725,
+      "end": 9.4525,
+      "start_frame": 916,
+      "end_frame": 944
+    },
+    {
+      "label": "silence",
+      "start": 9.4625,
+      "end": 9.5425,
+      "start_frame": 945,
+      "end_frame": 953
+    },
+    {
+      "label": "unvoiced",
+      "start": 9.5525,
+      "end": 9.5725,
+      "start_frame": 954,
+      "end_frame": 956
+    },
+    {
+      "label": "voiced",
+      "start": 9.5825,
+      "end": 9.6425,
+      "start_frame": 957,
+      "end_frame": 963
+    },
+    {
+      "label": "unvoiced",
+      "start": 9.6525,
+      "end": 9.7125,
+      "start_frame": 964,
+      "end_frame": 970
+    },
+    {
+      "label": "voiced",
+      "start": 9.7225,
+      "end": 9.7625,
+      "start_frame": 971,
+      "end_frame": 975
+    },
+    {
+      "label": "unvoiced",
+      "start": 9.7725,
+      "end": 9.8325,
+      "start_frame": 976,
+      "end_frame": 982
+    },
+    {
+      "label": "voiced",
+      "start": 9.8425,
+      "end": 9.8725,
+      "start_frame": 983,
+      "end_frame": 986
+    },
+    {
+      "label": "unvoiced",
+      "start": 9.8825,
+      "end": 10.0925,
+      "start_frame": 987,
+      "end_frame": 1008
+    },
+    {
+      "label": "voiced",
+      "start": 10.1025,
+      "end": 10.1925,
+      "start_frame": 1009,
+      "end_frame": 1018
+    },
+    {
+      "label": "unvoiced",
+      "start": 10.2025,
+      "end": 10.2125,
+      "start_frame": 1019,
+      "end_frame": 1020
+    },
+    {
+      "label": "voiced",
+      "start": 10.2225,
+      "end": 10.3025,
+      "start_frame": 1021,
+      "end_frame": 1029
+    },
+    {
+      "label": "unvoiced",
+      "start": 10.3125,
+      "end": 10.3225,
+      "start_frame": 1030,
+      "end_frame": 1031
+    },
+    {
+      "label": "voiced",
+      "start": 10.3325,
+      "end": 10.5825,
+      "start_frame": 1032,
+      "end_frame": 1057
+    },
+    {
+      "label": "unvoiced",
+      "start": 10.5925,
+      "end": 10.7025,
+      "start_frame": 1058,
+      "end_frame": 1069
+    },
+    {
+      "label": "voiced",
+      "start": 10.7125,
+      "end": 10.7725,
+      "start_frame": 1070,
+      "end_frame": 1076
+    },
+    {
+      "label": "unvoiced",
+      "start": 10.7825,
+      "end": 10.8425,
+      "start_frame": 1077,
+      "end_frame": 1083
+    },
+    {
+      "label": "voiced",
+      "start": 10.8525,
+      "end": 10.8525,
+      "start_frame": 1084,
+      "end_frame": 1084
+    },
+    {
+      "label": "unvoiced",
+      "start": 10.8625,
+      "end": 10.8725,
+      "start_frame": 1085,
+      "end_frame": 1086
+    },
+    {
+      "label": "voiced",
+      "start": 10.8825,
+      "end": 11.1425,
+      "start_frame": 1087,
+      "end_frame": 1113
+    },
+    {
+      "label": "unvoiced",
+      "start": 11.1525,
+      "end": 11.1525,
+      "start_frame": 1114,
+      "end_frame": 1114
+    },
+    {
+      "label": "silence",
+      "start": 11.1625,
+      "end": 11.1925,
+      "start_frame": 1115,
+      "end_frame": 1118
+    },
+    {
+      "label": "unvoiced",
+      "start": 11.2025,
+      "end": 11.2225,
+      "start_frame": 1119,
+      "end_frame": 1121
+    },
+    {
+      "label": "silence",
+      "start": 11.2325,
+      "end": 11.2725,
+      "start_frame": 1122,
+      "end_frame": 1126
+    },
+    {
+      "label": "unvoiced",
+      "start": 11.2825,
+      "end": 11.3625,
+      "start_frame": 1127,
+      "end_frame": 1135
+    },
+    {
+      "label": "silence",
+      "start": 11.3725,
+      "end": 11.4625,
+      "start_frame": 1136,
+      "end_frame": 1145
+    },
+    {
+      "label": "unvoiced",
+      "start": 11.4725,
+      "end": 11.7825,
+      "start_frame": 1146,
+      "end_frame": 1177
+    },
+    {
+      "label": "voiced",
+      "start": 11.7925,
+      "end": 11.8125,
+      "start_frame": 1178,
+      "end_frame": 1180
+    },
+    {
+      "label": "unvoiced",
+      "start": 11.8225,
+      "end": 12.1425,
+      "start_frame": 1181,
+      "end_frame": 1213
+    },
+    {
+      "label": "voiced",
+      "start": 12.1525,
+      "end": 12.2625,
+      "start_frame": 1214,
+      "end_frame": 1225
+    },
+    {
+      "label": "unvoiced",
+      "start": 12.2725,
+      "end": 12.3325,
+      "start_frame": 1226,
+      "end_frame": 1232
+    },
+    {
+      "label": "voiced",
+      "start": 12.3425,
+      "end": 12.4025,
+      "start_frame": 1233,
+      "end_frame": 1239
+    },
+    {
+      "label": "unvoiced",
+      "start": 12.4125,
+      "end": 12.7025,
+      "start_frame": 1240,
+      "end_frame": 1269
+    },
+    {
+      "label": "voiced",
+      "start": 12.7125,
+      "end": 12.7325,
+      "start_frame": 1270,
+      "end_frame": 1272
+    },
+    {
+      "label": "unvoiced",
+      "start": 12.7425,
+      "end": 12.8025,
+      "start_frame": 1273,
+      "end_frame": 1279
+    },
+    {
+      "label": "voiced",
+      "start": 12.8125,
+      "end": 12.9325,
+      "start_frame": 1280,
+      "end_frame": 1292
+    },
+    {
+      "label": "unvoiced",
+      "start": 12.9425,
+      "end": 12.9825,
+      "start_frame": 1293,
+      "end_frame": 1297
+    },
+    {
+      "label": "voiced",
+      "start": 12.9925,
+      "end": 13.0525,
+      "start_frame": 1298,
+      "end_frame": 1304
+    },
+    {
+      "label": "unvoiced",
+      "start": 13.0625,
+      "end": 13.3025,
+      "start_frame": 1305,
+      "end_frame": 1329
+    },
+    {
+      "label": "voiced",
+      "start": 13.3125,
+      "end": 13.3525,
+      "start_frame": 1330,
+      "end_frame": 1334
+    },
+    {
+      "label": "unvoiced",
+      "start": 13.3625,
+      "end": 13.3925,
+      "start_frame": 1335,
+      "end_frame": 1338
+    },
+    {
+      "label": "voiced",
+      "start": 13.4025,
+      "end": 13.8525,
+      "start_frame": 1339,
+      "end_frame": 1384
+    },
+    {
+      "label": "unvoiced",
+      "start": 13.8625,
+      "end": 14.3425,
+      "start_frame": 1385,
+      "end_frame": 1433
+    },
+    {
+      "label": "voiced",
+      "start": 14.3525,
+      "end": 14.4225,
+      "start_frame": 1434,
+      "end_frame": 1441
+    },
+    {
+      "label": "unvoiced",
+      "start": 14.4325,
+      "end": 14.7825,
+      "start_frame": 1442,
+      "end_frame": 1477
+    },
+    {
+      "label": "silence",
+      "start": 14.7925,
+      "end": 14.9925,
+      "start_frame": 1478,
+      "end_frame": 1498
+    },
+    {
+      "label": "unvoiced",
+      "start": 15.0025,
+      "end": 15.0325,
+      "start_frame": 1499,
+      "end_frame": 1502
+    },
+    {
+      "label": "voiced",
+      "start": 15.0425,
+      "end": 15.0425,
+      "start_frame": 1503,
+      "end_frame": 1503
+    },
+    {
+      "label": "unvoiced",
+      "start": 15.0525,
+      "end": 15.0625,
+      "start_frame": 1504,
+      "end_frame": 1505
+    },
+    {
+      "label": "voiced",
+      "start": 15.0725,
+      "end": 15.0825,
+      "start_frame": 1506,
+      "end_frame": 1507
+    },
+    {
+      "label": "unvoiced",
+      "start": 15.0925,
+      "end": 15.3325,
+      "start_frame": 1508,
+      "end_frame": 1532
+    },
+    {
+      "label": "voiced",
+      "start": 15.3425,
+      "end": 15.3425,
+      "start_frame": 1533,
+      "end_frame": 1533
+    },
+    {
+      "label": "unvoiced",
+      "start": 15.3525,
+      "end": 15.3625,
+      "start_frame": 1534,
+      "end_frame": 1535
+    },
+    {
+      "label": "voiced",
+      "start": 15.3725,
+      "end": 15.3825,
+      "start_frame": 1536,
+      "end_frame": 1537
+    },
+    {
+      "label": "unvoiced",
+      "start": 15.3925,
+      "end": 15.4325,
+      "start_frame": 1538,
+      "end_frame": 1542
+    },
+    {
+      "label": "voiced",
+      "start": 15.4425,
+      "end": 15.7125,
+      "start_frame": 1543,
+      "end_frame": 1570
+    },
+    {
+      "label": "unvoiced",
+      "start": 15.7225,
+      "end": 15.7225,
+      "start_frame": 1571,
+      "end_frame": 1571
+    },
+    {
+      "label": "voiced",
+      "start": 15.7325,
+      "end": 15.8225,
+      "start_frame": 1572,
+      "end_frame": 1581
+    },
+    {
+      "label": "unvoiced",
+      "start": 15.8325,
+      "end": 15.9125,
+      "start_frame": 1582,
+      "end_frame": 1590
+    },
+    {
+      "label": "voiced",
+      "start": 15.9225,
+      "end": 16.0325,
+      "start_frame": 1591,
+      "end_frame": 1602
+    },
+    {
+      "label": "unvoiced",
+      "start": 16.0425,
+      "end": 16.2925,
+      "start_frame": 1603,
+      "end_frame": 1628
+    },
+    {
+      "label": "voiced",
+      "start": 16.3025,
+      "end": 16.3025,
+      "start_frame": 1629,
+      "end_frame": 1629
+    },
+    {
+      "label": "unvoiced",
+      "start": 16.3125,
+      "end": 16.4025,
+      "start_frame": 1630,
+      "end_frame": 1639
+    },
+    {
+      "label": "voiced",
+      "start": 16.4125,
+      "end": 16.4625,
+      "start_frame": 1640,
+      "end_frame": 1645
+    },
+    {
+      "label": "unvoiced",
+      "start": 16.4725,
+      "end": 16.5725,
+      "start_frame": 1646,
+      "end_frame": 1656
+    },
+    {
+      "label": "voiced",
+      "start": 16.5825,
+      "end": 16.6925,
+      "start_frame": 1657,
+      "end_frame": 1668
+    },
+    {
+      "label": "unvoiced",
+      "start": 16.7025,
+      "end": 17.0625,
+      "start_frame": 1669,
+      "end_frame": 1705
+    },
+    {
+      "label": "voiced",
+      "start": 17.0725,
+      "end": 17.1025,
+      "start_frame": 1706,
+      "end_frame": 1709
+    },
+    {
+      "label": "unvoiced",
+      "start": 17.1125,
+      "end": 17.1925,
+      "start_frame": 1710,
+      "end_frame": 1718
+    },
+    {
+      "label": "silence",
+      "start": 17.2025,
+      "end": 17.5525,
+      "start_frame": 1719,
+      "end_frame": 1754
+    },
+    {
+      "label": "unvoiced",
+      "start": 17.5625,
+      "end": 17.5725,
+      "start_frame": 1755,
+      "end_frame": 1756
+    },
+    {
+      "label": "voiced",
+      "start": 17.5825,
+      "end": 17.6425,
+      "start_frame": 1757,
+      "end_frame": 1763
+    },
+    {
+      "label": "unvoiced",
+      "start": 17.6525,
+      "end": 17.6725,
+      "start_frame": 1764,
+      "end_frame": 1766
+    },
+    {
+      "label": "voiced",
+      "start": 17.6825,
+      "end": 17.7125,
+      "start_frame": 1767,
+      "end_frame": 1770
+    },
+    {
+      "label": "unvoiced",
+      "start": 17.7225,
+      "end": 17.8125,
+      "start_frame": 1771,
+      "end_frame": 1780
+    },
+    {
+      "label": "silence",
+      "start": 17.8225,
+      "end": 17.8425,
+      "start_frame": 1781,
+      "end_frame": 1783
+    },
+    {
+      "label": "unvoiced",
+      "start": 17.8525,
+      "end": 18.3125,
+      "start_frame": 1784,
+      "end_frame": 1830
+    },
+    {
+      "label": "voiced",
+      "start": 18.3225,
+      "end": 18.3325,
+      "start_frame": 1831,
+      "end_frame": 1832
+    },
+    {
+      "label": "unvoiced",
+      "start": 18.3425,
+      "end": 18.3825,
+      "start_frame": 1833,
+      "end_frame": 1837
+    },
+    {
+      "label": "silence",
+      "start": 18.3925,
+      "end": 19.3225,
+      "start_frame": 1838,
+      "end_frame": 1931
+    },
+    {
+      "label": "unvoiced",
+      "start": 19.3325,
+      "end": 19.4025,
+      "start_frame": 1932,
+      "end_frame": 1939
+    },
+    {
+      "label": "silence",
+      "start": 19.4125,
+      "end": 22.0625,
+      "start_frame": 1940,
+      "end_frame": 2205
+    }
+  ],
+  "boundaries": [
+    {
+      "time": 0.1625,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 0.4425,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 0.4925,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 0.6925,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 0.7225,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 0.8925,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 0.9525,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 0.9625,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 1.0325,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 1.2925,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 1.3425,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 1.5525,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 1.5725,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 1.6425,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 1.6925,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 1.8825,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 2.0725,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 2.1025,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 2.2625,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 2.5125,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 2.7525,
+      "transition": "voiced \u2192 silence"
+    },
+    {
+      "time": 2.8025,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 2.8425,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 2.9525,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 3.1725,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 3.2925,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 3.6325,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 3.7725,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 3.7825,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 3.9925,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 4.0425,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 4.1625,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 4.2325,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 4.4125,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 4.4325,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 4.5825,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 4.6025,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 4.7725,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 4.8125,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 4.9525,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 5.1425,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 5.2325,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 5.2525,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 5.2925,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 5.4225,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 5.5025,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 5.5125,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 5.5725,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 6.1725,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 6.2025,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 6.5125,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 6.5525,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 6.8325,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 6.8425,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 6.8725,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 6.9225,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 7.1625,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 7.2225,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 7.2525,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 7.8325,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 7.9925,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 8.0825,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 8.1325,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 8.2025,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 8.2325,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 8.2625,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 8.2725,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 8.3725,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 8.3925,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 8.5725,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 8.5825,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 8.8525,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 8.9825,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 9.1725,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 9.4625,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 9.5525,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 9.5825,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 9.6525,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 9.7225,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 9.7725,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 9.8425,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 9.8825,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 10.1025,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 10.2025,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 10.2225,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 10.3125,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 10.3325,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 10.5925,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 10.7125,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 10.7825,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 10.8525,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 10.8625,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 10.8825,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 11.1525,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 11.1625,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 11.2025,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 11.2325,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 11.2825,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 11.3725,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 11.4725,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 11.7925,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 11.8225,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 12.1525,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 12.2725,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 12.3425,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 12.4125,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 12.7125,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 12.7425,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 12.8125,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 12.9425,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 12.9925,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 13.0625,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 13.3125,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 13.3625,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 13.4025,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 13.8625,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 14.3525,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 14.4325,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 14.7925,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 15.0025,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 15.0425,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 15.0525,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 15.0725,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 15.0925,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 15.3425,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 15.3525,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 15.3725,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 15.3925,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 15.4425,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 15.7225,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 15.7325,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 15.8325,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 15.9225,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 16.0425,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 16.3025,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 16.3125,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 16.4125,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 16.4725,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 16.5825,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 16.7025,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 17.0725,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 17.1125,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 17.2025,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 17.5625,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 17.5825,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 17.6525,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 17.6825,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 17.7225,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 17.8225,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 17.8525,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 18.3225,
+      "transition": "unvoiced \u2192 voiced"
+    },
+    {
+      "time": 18.3425,
+      "transition": "voiced \u2192 unvoiced"
+    },
+    {
+      "time": 18.3925,
+      "transition": "unvoiced \u2192 silence"
+    },
+    {
+      "time": 19.3325,
+      "transition": "silence \u2192 unvoiced"
+    },
+    {
+      "time": 19.4125,
+      "transition": "unvoiced \u2192 silence"
+    }
+  ]
+}

@@ -1,0 +1,2033 @@
+{
+  "rmse_seconds": 0.12513326359744503,
+  "mae_seconds": 0.045033384025970395,
+  "n_manual_boundaries": 155,
+  "n_model_boundaries": 247,
+  "matched_pairs": [
+    {
+      "manual": 0.1625,
+      "model": 0.32029011786038075,
+      "error": 0.15779011786038075
+    },
+    {
+      "manual": 0.4425,
+      "model": 0.42038077969174975,
+      "error": 0.022119220308250254
+    },
+    {
+      "manual": 0.4925,
+      "model": 0.48043517679057113,
+      "error": 0.012064823209428865
+    },
+    {
+      "manual": 0.6925,
+      "model": 0.6806165004533091,
+      "error": 0.011883499546690879
+    },
+    {
+      "manual": 0.7225,
+      "model": 0.7206527651858567,
+      "error": 0.0018472348141432837
+    },
+    {
+      "manual": 0.8925,
+      "model": 0.9008159564823208,
+      "error": 0.008315956482320863
+    },
+    {
+      "manual": 0.9525,
+      "model": 0.9608703535811423,
+      "error": 0.008370353581142242
+    },
+    {
+      "manual": 0.9625,
+      "model": 0.9608703535811423,
+      "error": 0.0016296464188577664
+    },
+    {
+      "manual": 1.0325,
+      "model": 1.0409428830462375,
+      "error": 0.008442883046237526
+    },
+    {
+      "manual": 1.2925,
+      "model": 1.281160471441523,
+      "error": 0.011339528558476974
+    },
+    {
+      "manual": 1.3425,
+      "model": 1.3412148685403444,
+      "error": 0.0012851314596555863
+    },
+    {
+      "manual": 1.5525,
+      "model": 1.5413961922030823,
+      "error": 0.011103807796917664
+    },
+    {
+      "manual": 1.5725,
+      "model": 1.6014505893019038,
+      "error": 0.02895058930190375
+    },
+    {
+      "manual": 1.6425,
+      "model": 1.6615049864007252,
+      "error": 0.01900498640072512
+    },
+    {
+      "manual": 1.6925,
+      "model": 1.681523118766999,
+      "error": 0.01097688123300089
+    },
+    {
+      "manual": 1.8825,
+      "model": 1.9017225747960107,
+      "error": 0.01922257479601064
+    },
+    {
+      "manual": 2.0725,
+      "model": 2.081885766092475,
+      "error": 0.009385766092475212
+    },
+    {
+      "manual": 2.1025,
+      "model": 2.101903898458749,
+      "error": 0.000596101541251226
+    },
+    {
+      "manual": 2.2625,
+      "model": 2.262048957388939,
+      "error": 0.00045104261106132526
+    },
+    {
+      "manual": 2.5125,
+      "model": 2.542302810516772,
+      "error": 0.029802810516772027
+    },
+    {
+      "manual": 2.7525,
+      "model": 2.782520398912058,
+      "error": 0.03002039891205799
+    },
+    {
+      "manual": 2.8025,
+      "model": 2.782520398912058,
+      "error": 0.019979601087942278
+    },
+    {
+      "manual": 2.8425,
+      "model": 2.882611060743427,
+      "error": 0.040111060743427185
+    },
+    {
+      "manual": 2.9525,
+      "model": 2.942665457842248,
+      "error": 0.009834542157752146
+    },
+    {
+      "manual": 3.1725,
+      "model": 3.1028105167724385,
+      "error": 0.06968948322756141
+    },
+    {
+      "manual": 3.2925,
+      "model": 3.1028105167724385,
+      "error": 0.18968948322756152
+    },
+    {
+      "manual": 3.6325,
+      "model": 3.843481414324569,
+      "error": 0.21098141432456918
+    },
+    {
+      "manual": 3.7725,
+      "model": 3.843481414324569,
+      "error": 0.07098141432456906
+    },
+    {
+      "manual": 3.7825,
+      "model": 3.843481414324569,
+      "error": 0.06098141432456883
+    },
+    {
+      "manual": 3.9925,
+      "model": 4.0036264732547595,
+      "error": 0.01112647325475935
+    },
+    {
+      "manual": 4.0425,
+      "model": 4.063680870353581,
+      "error": 0.021180870353580517
+    },
+    {
+      "manual": 4.1625,
+      "model": 4.183789664551224,
+      "error": 0.021289664551224163
+    },
+    {
+      "manual": 4.2325,
+      "model": 4.263862194016319,
+      "error": 0.03136219401631912
+    },
+    {
+      "manual": 4.4125,
+      "model": 4.4240072529465095,
+      "error": 0.011507252946509894
+    },
+    {
+      "manual": 4.4325,
+      "model": 4.4240072529465095,
+      "error": 0.008492747053490568
+    },
+    {
+      "manual": 4.5825,
+      "model": 4.564134179510425,
+      "error": 0.018365820489574247
+    },
+    {
+      "manual": 4.6025,
+      "model": 4.564134179510425,
+      "error": 0.03836582048957471
+    },
+    {
+      "manual": 4.7725,
+      "model": 4.74429737080689,
+      "error": 0.02820262919311034
+    },
+    {
+      "manual": 4.8125,
+      "model": 4.8644061650045325,
+      "error": 0.05190616500453249
+    },
+    {
+      "manual": 4.9525,
+      "model": 4.944478694469628,
+      "error": 0.008021305530371947
+    },
+    {
+      "manual": 5.1425,
+      "model": 5.16467815049864,
+      "error": 0.02217815049863958
+    },
+    {
+      "manual": 5.2325,
+      "model": 5.264768812330009,
+      "error": 0.03226881233000878
+    },
+    {
+      "manual": 5.2525,
+      "model": 5.264768812330009,
+      "error": 0.012268812330008316
+    },
+    {
+      "manual": 5.2925,
+      "model": 5.264768812330009,
+      "error": 0.02773118766999172
+    },
+    {
+      "manual": 5.4225,
+      "model": 5.444932003626473,
+      "error": 0.022432003626472685
+    },
+    {
+      "manual": 5.5025,
+      "model": 5.525004533091568,
+      "error": 0.022504533091567858
+    },
+    {
+      "manual": 5.5125,
+      "model": 5.525004533091568,
+      "error": 0.01250453309156807
+    },
+    {
+      "manual": 5.5725,
+      "model": 5.525004533091568,
+      "error": 0.04749546690843154
+    },
+    {
+      "manual": 6.1725,
+      "model": 6.165584768812329,
+      "error": 0.0069152311876710115
+    },
+    {
+      "manual": 6.2025,
+      "model": 6.225639165911151,
+      "error": 0.02313916591115106
+    },
+    {
+      "manual": 6.5125,
+      "model": 6.48587488667271,
+      "error": 0.026625113327289895
+    },
+    {
+      "manual": 6.5525,
+      "model": 6.545929283771532,
+      "error": 0.006570716228468498
+    },
+    {
+      "manual": 6.8325,
+      "model": 6.826183136899365,
+      "error": 0.006316863100634507
+    },
+    {
+      "manual": 6.8425,
+      "model": 6.826183136899365,
+      "error": 0.01631686310063518
+    },
+    {
+      "manual": 6.8725,
+      "model": 6.866219401631913,
+      "error": 0.00628059836808692
+    },
+    {
+      "manual": 6.9225,
+      "model": 6.866219401631913,
+      "error": 0.05628059836808763
+    },
+    {
+      "manual": 7.1625,
+      "model": 7.126455122393471,
+      "error": 0.0360448776065283
+    },
+    {
+      "manual": 7.2225,
+      "model": 7.206527651858567,
+      "error": 0.015972348141433557
+    },
+    {
+      "manual": 7.2525,
+      "model": 7.206527651858567,
+      "error": 0.045972348141433805
+    },
+    {
+      "manual": 7.8325,
+      "model": 7.8471078875793285,
+      "error": 0.01460788757932896
+    },
+    {
+      "manual": 7.9925,
+      "model": 7.967216681776971,
+      "error": 0.025283318223028317
+    },
+    {
+      "manual": 8.0825,
+      "model": 8.107343608340887,
+      "error": 0.024843608340887613
+    },
+    {
+      "manual": 8.1325,
+      "model": 8.127361740707162,
+      "error": 0.0051382592928383986
+    },
+    {
+      "manual": 8.2025,
+      "model": 8.207434270172257,
+      "error": 0.004934270172256561
+    },
+    {
+      "manual": 8.2325,
+      "model": 8.22745240253853,
+      "error": 0.005047597461469877
+    },
+    {
+      "manual": 8.2625,
+      "model": 8.267488667271078,
+      "error": 0.004988667271078384
+    },
+    {
+      "manual": 8.2725,
+      "model": 8.267488667271078,
+      "error": 0.005011332728923179
+    },
+    {
+      "manual": 8.3725,
+      "model": 8.347561196736173,
+      "error": 0.02493880326382758
+    },
+    {
+      "manual": 8.3925,
+      "model": 8.347561196736173,
+      "error": 0.044938803263827154
+    },
+    {
+      "manual": 8.5725,
+      "model": 8.587778785131459,
+      "error": 0.01527878513145886
+    },
+    {
+      "manual": 8.5825,
+      "model": 8.587778785131459,
+      "error": 0.005278785131459074
+    },
+    {
+      "manual": 8.8525,
+      "model": 8.848014505893019,
+      "error": 0.00448549410698007
+    },
+    {
+      "manual": 8.9825,
+      "model": 8.948105167724387,
+      "error": 0.034394832275612686
+    },
+    {
+      "manual": 9.1725,
+      "model": 9.148286491387125,
+      "error": 0.02421350861287408
+    },
+    {
+      "manual": 9.4625,
+      "model": 9.288413417951041,
+      "error": 0.17408658204895922
+    },
+    {
+      "manual": 9.5525,
+      "model": 9.668757932910244,
+      "error": 0.11625793291024422
+    },
+    {
+      "manual": 9.5825,
+      "model": 9.668757932910244,
+      "error": 0.08625793291024486
+    },
+    {
+      "manual": 9.6525,
+      "model": 9.668757932910244,
+      "error": 0.016257932910244577
+    },
+    {
+      "manual": 9.7225,
+      "model": 9.768848594741613,
+      "error": 0.04634859474161246
+    },
+    {
+      "manual": 9.7725,
+      "model": 9.768848594741613,
+      "error": 0.0036514052583882517
+    },
+    {
+      "manual": 9.8425,
+      "model": 9.848921124206708,
+      "error": 0.006421124206708484
+    },
+    {
+      "manual": 9.8825,
+      "model": 9.90897552130553,
+      "error": 0.02647552130552988
+    },
+    {
+      "manual": 10.1025,
+      "model": 10.06912058023572,
+      "error": 0.033379419764278495
+    },
+    {
+      "manual": 10.2025,
+      "model": 10.189229374433364,
+      "error": 0.013270625566637051
+    },
+    {
+      "manual": 10.2225,
+      "model": 10.249283771532184,
+      "error": 0.02678377153218392
+    },
+    {
+      "manual": 10.3125,
+      "model": 10.32935630099728,
+      "error": 0.016856300997279305
+    },
+    {
+      "manual": 10.3325,
+      "model": 10.32935630099728,
+      "error": 0.0031436990027202683
+    },
+    {
+      "manual": 10.5925,
+      "model": 10.629628286491386,
+      "error": 0.03712828649138622
+    },
+    {
+      "manual": 10.7125,
+      "model": 10.729718948322756,
+      "error": 0.017218948322755168
+    },
+    {
+      "manual": 10.7825,
+      "model": 10.769755213055303,
+      "error": 0.012744786944697495
+    },
+    {
+      "manual": 10.8525,
+      "model": 10.829809610154124,
+      "error": 0.022690389845875458
+    },
+    {
+      "manual": 10.8625,
+      "model": 10.829809610154124,
+      "error": 0.03269038984587702
+    },
+    {
+      "manual": 10.8825,
+      "model": 10.829809610154124,
+      "error": 0.052690389845876595
+    },
+    {
+      "manual": 11.1525,
+      "model": 11.07002719854941,
+      "error": 0.08247280145059044
+    },
+    {
+      "manual": 11.1625,
+      "model": 11.07002719854941,
+      "error": 0.09247280145059023
+    },
+    {
+      "manual": 11.2025,
+      "model": 11.07002719854941,
+      "error": 0.13247280145059115
+    },
+    {
+      "manual": 11.2325,
+      "model": 11.07002719854941,
+      "error": 0.1624728014505905
+    },
+    {
+      "manual": 11.2825,
+      "model": 11.07002719854941,
+      "error": 0.21247280145059122
+    },
+    {
+      "manual": 11.3725,
+      "model": 11.530444242973708,
+      "error": 0.15794424297370746
+    },
+    {
+      "manual": 11.4725,
+      "model": 11.530444242973708,
+      "error": 0.057944242973707816
+    },
+    {
+      "manual": 11.7925,
+      "model": 11.790679963735267,
+      "error": 0.0018200362647338153
+    },
+    {
+      "manual": 11.8225,
+      "model": 11.850734360834087,
+      "error": 0.02823436083408737
+    },
+    {
+      "manual": 12.1525,
+      "model": 12.110970081595648,
+      "error": 0.04152991840435227
+    },
+    {
+      "manual": 12.2725,
+      "model": 12.311151405258386,
+      "error": 0.03865140525838484
+    },
+    {
+      "manual": 12.3425,
+      "model": 12.351187669990933,
+      "error": 0.008687669990933955
+    },
+    {
+      "manual": 12.4125,
+      "model": 12.411242067089754,
+      "error": 0.0012579329102457848
+    },
+    {
+      "manual": 12.7125,
+      "model": 12.771568449682682,
+      "error": 0.0590684496826821
+    },
+    {
+      "manual": 12.7425,
+      "model": 12.771568449682682,
+      "error": 0.02906844968268274
+    },
+    {
+      "manual": 12.8125,
+      "model": 12.771568449682682,
+      "error": 0.040931550317317544
+    },
+    {
+      "manual": 12.9425,
+      "model": 12.97174977334542,
+      "error": 0.029249773345419783
+    },
+    {
+      "manual": 12.9925,
+      "model": 12.97174977334542,
+      "error": 0.02075022665457915
+    },
+    {
+      "manual": 13.0625,
+      "model": 13.071840435176789,
+      "error": 0.00934043517678873
+    },
+    {
+      "manual": 13.3125,
+      "model": 13.372112420670897,
+      "error": 0.05961242067089678
+    },
+    {
+      "manual": 13.3625,
+      "model": 13.372112420670897,
+      "error": 0.009612420670896071
+    },
+    {
+      "manual": 13.4025,
+      "model": 13.39213055303717,
+      "error": 0.010369446962830153
+    },
+    {
+      "manual": 13.8625,
+      "model": 13.832529465095194,
+      "error": 0.029970534904807167
+    },
+    {
+      "manual": 14.3525,
+      "model": 14.332982774252038,
+      "error": 0.01951722574796122
+    },
+    {
+      "manual": 14.4325,
+      "model": 14.433073436083408,
+      "error": 0.0005734360834086516
+    },
+    {
+      "manual": 14.7925,
+      "model": 15.013599274705347,
+      "error": 0.22109927470534707
+    },
+    {
+      "manual": 15.0025,
+      "model": 15.013599274705347,
+      "error": 0.011099274705347995
+    },
+    {
+      "manual": 15.0425,
+      "model": 15.013599274705347,
+      "error": 0.02890072529465293
+    },
+    {
+      "manual": 15.0525,
+      "model": 15.013599274705347,
+      "error": 0.038900725294652716
+    },
+    {
+      "manual": 15.0725,
+      "model": 15.093671804170443,
+      "error": 0.021171804170442954
+    },
+    {
+      "manual": 15.0925,
+      "model": 15.093671804170443,
+      "error": 0.0011718041704433801
+    },
+    {
+      "manual": 15.3425,
+      "model": 15.353907524932003,
+      "error": 0.01140752493200381
+    },
+    {
+      "manual": 15.3525,
+      "model": 15.353907524932003,
+      "error": 0.0014075249320040228
+    },
+    {
+      "manual": 15.3725,
+      "model": 15.353907524932003,
+      "error": 0.018592475067997327
+    },
+    {
+      "manual": 15.3925,
+      "model": 15.353907524932003,
+      "error": 0.0385924750679969
+    },
+    {
+      "manual": 15.4425,
+      "model": 15.453998186763371,
+      "error": 0.011498186763370555
+    },
+    {
+      "manual": 15.7225,
+      "model": 15.734252039891205,
+      "error": 0.011752039891204547
+    },
+    {
+      "manual": 15.7325,
+      "model": 15.734252039891205,
+      "error": 0.0017520398912047597
+    },
+    {
+      "manual": 15.8325,
+      "model": 15.794306436990025,
+      "error": 0.03819356300997434
+    },
+    {
+      "manual": 15.9225,
+      "model": 15.934433363553943,
+      "error": 0.011933363553943366
+    },
+    {
+      "manual": 16.0425,
+      "model": 16.054542157751584,
+      "error": 0.01204215775158346
+    },
+    {
+      "manual": 16.3025,
+      "model": 16.33479601087942,
+      "error": 0.03229601087942058
+    },
+    {
+      "manual": 16.3125,
+      "model": 16.33479601087942,
+      "error": 0.022296010879419015
+    },
+    {
+      "manual": 16.4125,
+      "model": 16.414868540344514,
+      "error": 0.0023685403445128372
+    },
+    {
+      "manual": 16.4725,
+      "model": 16.45490480507706,
+      "error": 0.01759519492294004
+    },
+    {
+      "manual": 16.5825,
+      "model": 16.59503173164098,
+      "error": 0.01253173164097987
+    },
+    {
+      "manual": 16.7025,
+      "model": 16.67510426110607,
+      "error": 0.027395738893929433
+    },
+    {
+      "manual": 17.0725,
+      "model": 17.055448776065276,
+      "error": 0.017051223934725357
+    },
+    {
+      "manual": 17.1125,
+      "model": 17.095485040797822,
+      "error": 0.01701495920217866
+    },
+    {
+      "manual": 17.2025,
+      "model": 17.095485040797822,
+      "error": 0.10701495920217852
+    },
+    {
+      "manual": 17.5625,
+      "model": 17.595938349954668,
+      "error": 0.03343834995466821
+    },
+    {
+      "manual": 17.5825,
+      "model": 17.595938349954668,
+      "error": 0.013438349954668638
+    },
+    {
+      "manual": 17.6525,
+      "model": 17.635974614687214,
+      "error": 0.0165253853127858
+    },
+    {
+      "manual": 17.6825,
+      "model": 17.676010879419763,
+      "error": 0.00648912058023754
+    },
+    {
+      "manual": 17.7225,
+      "model": 17.736065276518584,
+      "error": 0.013565276518583858
+    },
+    {
+      "manual": 17.8225,
+      "model": 17.85617407071623,
+      "error": 0.03367407071622708
+    },
+    {
+      "manual": 17.8525,
+      "model": 17.85617407071623,
+      "error": 0.003674070716229494
+    },
+    {
+      "manual": 18.3225,
+      "model": 18.336609247506797,
+      "error": 0.014109247506794986
+    },
+    {
+      "manual": 18.3425,
+      "model": 18.336609247506797,
+      "error": 0.005890752493204587
+    },
+    {
+      "manual": 18.3925,
+      "model": 18.376645512239346,
+      "error": 0.015854487760652347
+    },
+    {
+      "manual": 19.3325,
+      "model": 18.376645512239346,
+      "error": 0.9558544877606536
+    },
+    {
+      "manual": 19.4125,
+      "model": 18.376645512239346,
+      "error": 1.0358544877606555
+    }
+  ],
+  "segment_mappings": [
+    {
+      "manual_label": "silence",
+      "start": 0.0125,
+      "end": 0.1525,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 0.1625,
+      "end": 0.4325,
+      "mapped_phone": "H",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.074
+    },
+    {
+      "manual_label": "voiced",
+      "start": 0.4425,
+      "end": 0.4825,
+      "mapped_phone": "O",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.052
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 0.4925,
+      "end": 0.6825,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.105
+    },
+    {
+      "manual_label": "voiced",
+      "start": 0.6925,
+      "end": 0.7125,
+      "mapped_phone": "H",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.407
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 0.7225,
+      "end": 0.8825,
+      "mapped_phone": "S",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.125
+    },
+    {
+      "manual_label": "voiced",
+      "start": 0.8925,
+      "end": 0.9425,
+      "mapped_phone": "S",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.4
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 0.9525,
+      "end": 0.9525,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 0.9625,
+      "end": 1.0225,
+      "mapped_phone": "M",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.334
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 1.0325,
+      "end": 1.2825,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.16
+    },
+    {
+      "manual_label": "voiced",
+      "start": 1.2925,
+      "end": 1.3325,
+      "mapped_phone": "E",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.217
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 1.3425,
+      "end": 1.5425,
+      "mapped_phone": "H",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.2
+    },
+    {
+      "manual_label": "voiced",
+      "start": 1.5525,
+      "end": 1.5625,
+      "mapped_phone": "N",
+      "phone_is_voiced": true,
+      "overlap_frac": 1.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 1.5725,
+      "end": 1.6325,
+      "mapped_phone": "D",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.334
+    },
+    {
+      "manual_label": "voiced",
+      "start": 1.6425,
+      "end": 1.6825,
+      "mapped_phone": "E",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.5
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 1.6925,
+      "end": 1.8725,
+      "mapped_phone": "S",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.222
+    },
+    {
+      "manual_label": "voiced",
+      "start": 1.8825,
+      "end": 2.0625,
+      "mapped_phone": "A",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.111
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 2.0725,
+      "end": 2.0925,
+      "mapped_phone": "I",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.531
+    },
+    {
+      "manual_label": "voiced",
+      "start": 2.1025,
+      "end": 2.2525,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.267
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 2.2625,
+      "end": 2.5025,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.167
+    },
+    {
+      "manual_label": "voiced",
+      "start": 2.5125,
+      "end": 2.7425,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.087
+    },
+    {
+      "manual_label": "silence",
+      "start": 2.7525,
+      "end": 2.7925,
+      "mapped_phone": "T",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.249
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 2.8025,
+      "end": 2.8325,
+      "mapped_phone": "T",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.001
+    },
+    {
+      "manual_label": "voiced",
+      "start": 2.8425,
+      "end": 2.9425,
+      "mapped_phone": "E",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.2
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 2.9525,
+      "end": 3.1625,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.191
+    },
+    {
+      "manual_label": "silence",
+      "start": 3.1725,
+      "end": 3.2825,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 3.2925,
+      "end": 3.6225,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "silence",
+      "start": 3.6325,
+      "end": 3.7625,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 3.7725,
+      "end": 3.7725,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 3.7825,
+      "end": 3.9825,
+      "mapped_phone": "I",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.1
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 3.9925,
+      "end": 4.0325,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.722
+    },
+    {
+      "manual_label": "voiced",
+      "start": 4.0425,
+      "end": 4.1525,
+      "mapped_phone": "R",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.182
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 4.1625,
+      "end": 4.2225,
+      "mapped_phone": "G",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.334
+    },
+    {
+      "manual_label": "voiced",
+      "start": 4.2325,
+      "end": 4.4025,
+      "mapped_phone": "A",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.118
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 4.4125,
+      "end": 4.4225,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 4.4325,
+      "end": 4.5725,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.286
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 4.5825,
+      "end": 4.5925,
+      "mapped_phone": "M",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.165
+    },
+    {
+      "manual_label": "voiced",
+      "start": 4.6025,
+      "end": 4.7625,
+      "mapped_phone": "Y",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.125
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 4.7725,
+      "end": 4.8025,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 4.8125,
+      "end": 4.9425,
+      "mapped_phone": "I",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.154
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 4.9525,
+      "end": 5.1325,
+      "mapped_phone": "E",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.222
+    },
+    {
+      "manual_label": "voiced",
+      "start": 5.1425,
+      "end": 5.2225,
+      "mapped_phone": "O",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.25
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 5.2325,
+      "end": 5.2425,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "silence",
+      "start": 5.2525,
+      "end": 5.2825,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.591
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 5.2925,
+      "end": 5.4125,
+      "mapped_phone": "A",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.167
+    },
+    {
+      "manual_label": "voiced",
+      "start": 5.4225,
+      "end": 5.4925,
+      "mapped_phone": "M",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.572
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 5.5025,
+      "end": 5.5025,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 5.5125,
+      "end": 5.5625,
+      "mapped_phone": "Y",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.4
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 5.5725,
+      "end": 6.1625,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.034
+    },
+    {
+      "manual_label": "voiced",
+      "start": 6.1725,
+      "end": 6.1925,
+      "mapped_phone": "E",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.655
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 6.2025,
+      "end": 6.5025,
+      "mapped_phone": "R",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.133
+    },
+    {
+      "manual_label": "voiced",
+      "start": 6.5125,
+      "end": 6.5425,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 6.5525,
+      "end": 6.8225,
+      "mapped_phone": "X",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.148
+    },
+    {
+      "manual_label": "voiced",
+      "start": 6.8325,
+      "end": 6.8325,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 6.8425,
+      "end": 6.8625,
+      "mapped_phone": "A",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.185
+    },
+    {
+      "manual_label": "silence",
+      "start": 6.8725,
+      "end": 6.9125,
+      "mapped_phone": "C",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.343
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 6.9225,
+      "end": 7.1525,
+      "mapped_phone": "T",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.087
+    },
+    {
+      "manual_label": "voiced",
+      "start": 7.1625,
+      "end": 7.2125,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.119
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 7.2225,
+      "end": 7.2425,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 1.0
+    },
+    {
+      "manual_label": "silence",
+      "start": 7.2525,
+      "end": 7.8225,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.025
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 7.8325,
+      "end": 7.9825,
+      "mapped_phone": "T",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.133
+    },
+    {
+      "manual_label": "silence",
+      "start": 7.9925,
+      "end": 8.0725,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.184
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 8.0825,
+      "end": 8.1225,
+      "mapped_phone": "Q",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.379
+    },
+    {
+      "manual_label": "voiced",
+      "start": 8.1325,
+      "end": 8.1925,
+      "mapped_phone": "U",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.248
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 8.2025,
+      "end": 8.2225,
+      "mapped_phone": "I",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.753
+    },
+    {
+      "manual_label": "voiced",
+      "start": 8.2325,
+      "end": 8.2525,
+      "mapped_phone": "C",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.749
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 8.2625,
+      "end": 8.2625,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "silence",
+      "start": 8.2725,
+      "end": 8.3625,
+      "mapped_phone": "K",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.167
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 8.3725,
+      "end": 8.3825,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 8.3925,
+      "end": 8.5625,
+      "mapped_phone": "B",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.118
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 8.5725,
+      "end": 8.5725,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 8.5825,
+      "end": 8.8425,
+      "mapped_phone": "N",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.154
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 8.8525,
+      "end": 8.9725,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.296
+    },
+    {
+      "manual_label": "voiced",
+      "start": 8.9825,
+      "end": 9.1625,
+      "mapped_phone": "O",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.111
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 9.1725,
+      "end": 9.4525,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.143
+    },
+    {
+      "manual_label": "silence",
+      "start": 9.4625,
+      "end": 9.5425,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 9.5525,
+      "end": 9.5725,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 9.5825,
+      "end": 9.6425,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 9.6525,
+      "end": 9.7125,
+      "mapped_phone": "J",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.334
+    },
+    {
+      "manual_label": "voiced",
+      "start": 9.7225,
+      "end": 9.7625,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 9.7725,
+      "end": 9.8325,
+      "mapped_phone": "M",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.334
+    },
+    {
+      "manual_label": "voiced",
+      "start": 9.8425,
+      "end": 9.8725,
+      "mapped_phone": "P",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.667
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 9.8825,
+      "end": 10.0925,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.191
+    },
+    {
+      "manual_label": "voiced",
+      "start": 10.1025,
+      "end": 10.1925,
+      "mapped_phone": "E",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.222
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 10.2025,
+      "end": 10.2125,
+      "mapped_phone": "R",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.675
+    },
+    {
+      "manual_label": "voiced",
+      "start": 10.2225,
+      "end": 10.3025,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.25
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 10.3125,
+      "end": 10.3225,
+      "mapped_phone": "T",
+      "phone_is_voiced": false,
+      "overlap_frac": 1.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 10.3325,
+      "end": 10.5825,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.24
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 10.5925,
+      "end": 10.7025,
+      "mapped_phone": "Z",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.182
+    },
+    {
+      "manual_label": "voiced",
+      "start": 10.7125,
+      "end": 10.7725,
+      "mapped_phone": "Y",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.334
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 10.7825,
+      "end": 10.8425,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.455
+    },
+    {
+      "manual_label": "voiced",
+      "start": 10.8525,
+      "end": 10.8525,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 10.8625,
+      "end": 10.8725,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 10.8825,
+      "end": 11.1425,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.279
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 11.1525,
+      "end": 11.1525,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "silence",
+      "start": 11.1625,
+      "end": 11.1925,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 11.2025,
+      "end": 11.2225,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "silence",
+      "start": 11.2325,
+      "end": 11.2725,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 11.2825,
+      "end": 11.3625,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "silence",
+      "start": 11.3725,
+      "end": 11.4625,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 11.4725,
+      "end": 11.7825,
+      "mapped_phone": "S",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.129
+    },
+    {
+      "manual_label": "voiced",
+      "start": 11.7925,
+      "end": 11.8125,
+      "mapped_phone": "E",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.91
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 11.8225,
+      "end": 12.1425,
+      "mapped_phone": "H",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.125
+    },
+    {
+      "manual_label": "voiced",
+      "start": 12.1525,
+      "end": 12.2625,
+      "mapped_phone": "T",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.182
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 12.2725,
+      "end": 12.3325,
+      "mapped_phone": "A",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.334
+    },
+    {
+      "manual_label": "voiced",
+      "start": 12.3425,
+      "end": 12.4025,
+      "mapped_phone": "I",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.334
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 12.4125,
+      "end": 12.7025,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.276
+    },
+    {
+      "manual_label": "voiced",
+      "start": 12.7125,
+      "end": 12.7325,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 12.7425,
+      "end": 12.8025,
+      "mapped_phone": "V",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.334
+    },
+    {
+      "manual_label": "voiced",
+      "start": 12.8125,
+      "end": 12.9325,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 12.9425,
+      "end": 12.9825,
+      "mapped_phone": "I",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.269
+    },
+    {
+      "manual_label": "voiced",
+      "start": 12.9925,
+      "end": 13.0525,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 13.0625,
+      "end": 13.3025,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.167
+    },
+    {
+      "manual_label": "voiced",
+      "start": 13.3125,
+      "end": 13.3525,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 13.3625,
+      "end": 13.3925,
+      "mapped_phone": "A",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.667
+    },
+    {
+      "manual_label": "voiced",
+      "start": 13.4025,
+      "end": 13.8525,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.089
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 13.8625,
+      "end": 14.3425,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.125
+    },
+    {
+      "manual_label": "voiced",
+      "start": 14.3525,
+      "end": 14.4225,
+      "mapped_phone": "D",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.286
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 14.4325,
+      "end": 14.7825,
+      "mapped_phone": "S",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.114
+    },
+    {
+      "manual_label": "silence",
+      "start": 14.7925,
+      "end": 14.9925,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 15.0025,
+      "end": 15.0325,
+      "mapped_phone": "M",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.63
+    },
+    {
+      "manual_label": "voiced",
+      "start": 15.0425,
+      "end": 15.0425,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 15.0525,
+      "end": 15.0625,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 15.0725,
+      "end": 15.0825,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 15.0925,
+      "end": 15.3325,
+      "mapped_phone": "Y",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.083
+    },
+    {
+      "manual_label": "voiced",
+      "start": 15.3425,
+      "end": 15.3425,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 15.3525,
+      "end": 15.3625,
+      "mapped_phone": "D",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.859
+    },
+    {
+      "manual_label": "voiced",
+      "start": 15.3725,
+      "end": 15.3825,
+      "mapped_phone": "D",
+      "phone_is_voiced": true,
+      "overlap_frac": 1.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 15.3925,
+      "end": 15.4325,
+      "mapped_phone": "D",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.036
+    },
+    {
+      "manual_label": "voiced",
+      "start": 15.4425,
+      "end": 15.7125,
+      "mapped_phone": "I",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.074
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 15.7225,
+      "end": 15.7225,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 15.7325,
+      "end": 15.8225,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.313
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 15.8325,
+      "end": 15.9125,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.023
+    },
+    {
+      "manual_label": "voiced",
+      "start": 15.9225,
+      "end": 16.0325,
+      "mapped_phone": "D",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.346
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 16.0425,
+      "end": 16.2925,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.16
+    },
+    {
+      "manual_label": "voiced",
+      "start": 16.3025,
+      "end": 16.3025,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 16.3125,
+      "end": 16.4025,
+      "mapped_phone": "G",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.222
+    },
+    {
+      "manual_label": "voiced",
+      "start": 16.4125,
+      "end": 16.4625,
+      "mapped_phone": "L",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.4
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 16.4725,
+      "end": 16.5725,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.2
+    },
+    {
+      "manual_label": "voiced",
+      "start": 16.5825,
+      "end": 16.6925,
+      "mapped_phone": "R",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.182
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 16.7025,
+      "end": 17.0625,
+      "mapped_phone": "C",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.056
+    },
+    {
+      "manual_label": "voiced",
+      "start": 17.0725,
+      "end": 17.1025,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.234
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 17.1125,
+      "end": 17.1925,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.538
+    },
+    {
+      "manual_label": "silence",
+      "start": 17.2025,
+      "end": 17.5525,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 17.5625,
+      "end": 17.5725,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "voiced",
+      "start": 17.5825,
+      "end": 17.6425,
+      "mapped_phone": "A",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.334
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 17.6525,
+      "end": 17.6725,
+      "mapped_phone": "R",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.175
+    },
+    {
+      "manual_label": "voiced",
+      "start": 17.6825,
+      "end": 17.7125,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.549
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 17.7225,
+      "end": 17.8125,
+      "mapped_phone": "I",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.222
+    },
+    {
+      "manual_label": "silence",
+      "start": 17.8225,
+      "end": 17.8425,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 17.8525,
+      "end": 18.3125,
+      "mapped_phone": "R",
+      "phone_is_voiced": true,
+      "overlap_frac": 0.087
+    },
+    {
+      "manual_label": "voiced",
+      "start": 18.3225,
+      "end": 18.3325,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 18.3425,
+      "end": 18.3825,
+      "mapped_phone": "|",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.854
+    },
+    {
+      "manual_label": "silence",
+      "start": 18.3925,
+      "end": 19.3225,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "unvoiced",
+      "start": 19.3325,
+      "end": 19.4025,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    },
+    {
+      "manual_label": "silence",
+      "start": 19.4125,
+      "end": 22.0625,
+      "mapped_phone": "<UNK>",
+      "phone_is_voiced": false,
+      "overlap_frac": 0.0
+    }
+  ]
+}

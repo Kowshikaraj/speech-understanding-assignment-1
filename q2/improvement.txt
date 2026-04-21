@@ -1,0 +1,5 @@
+Proposed Improvement:
+We introduce dropout in the encoder layer to improve generalization and reduce overfitting. 
+Since the dataset is small, the baseline model overfits quickly. Dropout helps the model 
+learn more robust speaker representations. This is expected to improve performance of 
+the disentangled model when trained on limited data.
